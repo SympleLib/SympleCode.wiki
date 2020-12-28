@@ -47,7 +47,7 @@ Name of the function, call this anything you like.
 Listed as `type` `name` seperated by a `,`.
 
 ### `modifiers`:
-See [Function Modifiers](https://google.com).
+See [Function Modifiers](./Function%20Modifiers).
 
 ### `body`:
 Steps to execute while running function.
