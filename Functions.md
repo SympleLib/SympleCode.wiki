@@ -1,4 +1,22 @@
-Functions are laid out as they would in any typical language
+# Usage
+Calling a function is very simple:
+`name` **(** `arguments` **);**
+
+## Example
+
+`puts("Hello, world!");`
+
+## Reference
+
+### `name`:
+Name of the function you are calling.
+
+### `arguments`:
+Arguments your passing to the function.
+
+# Declaration
+
+Functions are laid out as they would in any typical language:
 
 `return_type` `name` **(** `arguments` **)** `modifiers`
 
@@ -8,7 +26,16 @@ Functions are laid out as they would in any typical language
 
 **};**
 
----
+## Example
+
+```
+void PrintName(string name) ccall
+{
+    printf(name);
+};
+```
+
+## Reference
 
 ### `return_type`:
 Any type, _(ex: **void**, **int**, **bool**, etc)_.
