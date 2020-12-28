@@ -38,7 +38,7 @@ void PrintName(string name) ccall
 ## Reference
 
 ### `return_type`:
-Any type, _(ex: **void**, **int**, **bool**, etc)_.
+See [Types](./Types).
 
 ### `name`:
 Name of the function, call this anything you like.
@@ -47,7 +47,7 @@ Name of the function, call this anything you like.
 Listed as `type` `name` seperated by a `,`.
 
 ### `modifiers`:
-_(flags)_, Can change format, visibility, etc; _(ex: **symplecall**, **ccall**, **static**, etc)_.
+See [Function Modifiers](https://google.com).
 
 ### `body`:
 Steps to execute while running function.
