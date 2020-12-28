@@ -25,13 +25,13 @@ _or_
 ## Reference
 
 ### `type`:
-Any type, (ex: void, int, bool, etc).
+See [Types](./Types).
 
 ### `name`:
 Name of the variable, name this anything you like.
 
 ### `modifiers`:
-See [Variable Modifiers](https://google.com).
+See [Variable Modifiers](./Variable%20Modifiers).
 
 ### `value`:
 Initialer value to set the variable too.
