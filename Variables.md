@@ -12,11 +12,11 @@ Just put the name of the variable.
 
 Variables are declared as they would in any other language
 
-`type` `name` **;**
+`type` `name` `modifiers` **;**
 
 _or_
 
-`type` `name` **=** `value` **;**
+`type` `name` `modifiers` **=** `value` **;**
 
 ## Example
 
@@ -29,6 +29,9 @@ Any type, (ex: void, int, bool, etc).
 
 ### `name`:
 Name of the variable, name this anything you like.
+
+### `modifiers`:
+See [Variable Modifiers](https://google.com).
 
 ### `value`:
 Initialer value to set the variable too.
