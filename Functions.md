@@ -29,7 +29,7 @@ hint PrintText(char* text);
 ```
 Then you are free to call the function, otherwise the compiler will give you an error.
 
-You can also declare function hints with the extern keyword `extern`.
+You can also declare function hints with the external keyword `external`.
 
 ### Function Pointers
 
