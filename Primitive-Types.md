@@ -1,5 +1,3 @@
-As of right now, the only types are primitive types, here is a table of each type and there sizes;
-
 | Type | Size (in bytes) |
 | --- | --- |
 | `void` | 0 |
