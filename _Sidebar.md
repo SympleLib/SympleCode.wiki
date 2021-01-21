@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](.)
 
 - [Functions](Functions)
   - [Function Modifiers](Function-Modifiers)
