@@ -6,4 +6,4 @@ Function Modifiers can change function visibility, format and more.
 | `ccall` | C function format (`_` followed by function name). |
 | `stdcall` | Standard function format. |
 | | |
-| `static` | Visible only to this compilation unit (file). |
+| `private` | Visible only to this compilation unit (file). |
