@@ -4,7 +4,7 @@ Functions are a set of instructions you run. They can range from just printing t
 
 ### Declaring a Function
 
-Functions are declared with the return type (see [types](Types)), followed by the name then [arguments](Function%20Arguments) surrounded by parenthesis `()`, followed by [function modifiers](Function%20Modifiers), then the code they run surrounded by braces `{}`, and don't forget the semicolon `;`.
+Functions are declared with the return type (see [types](Types)), followed by the name then [arguments](Function-Arguments) surrounded by parenthesis `()`, followed by [function modifiers](Function-Modifiers), then the code they run surrounded by braces `{}`, and don't forget the semicolon `;`.
 
 For instance declaring a function that would print text to the console could be laid out as so:
 ```c
