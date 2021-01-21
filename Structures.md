@@ -21,3 +21,7 @@ Declaring a [variable](Variables) with the [type](Types) of the structure is as 
 ```c
 Person teddy = Person { "Teddy", 12, 9999 };
 ```
+
+### Accessing Fields
+
+Structures are useless if you can't access there fields 
