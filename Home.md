@@ -1,4 +1,4 @@
-# Welcome to the Symple Code wiki!
+# Welcome to the Symple C wiki!
 
 ### Example Code
 
