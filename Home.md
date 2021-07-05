@@ -2,13 +2,9 @@
 
 ### Example Code
 
-> ```c
-> #include "libc/io.sy"
+> ```cs
+> import Libc;
 >
-> int main()
-> {
+> int Main(char **args, int nArgs) =>
 >     puts("Hello, world!");
->
->     return 0;
-> };
 > ```
