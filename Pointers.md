@@ -9,7 +9,7 @@ Declaring a pointer is easy, just put an asterisk `*` after a type. For instance
 
 To get a pointer from another variable is also simple, just put an at `@` before the variable name. For example, if you want a pointer to a variable named `jake`, just write `@jake`.
 
-To allocate a pointer from memory, you can use the `malloc` function from the c standard library, just make sure to include `libc/memory.sy`. Also, when you do that be sure to free the memory.
+To allocate a pointer from memory, you can use the `malloc` function from the c standard library, just make sure to import `Libc`. Also, when you do that be sure to free the memory.
 
 ### Using Pointers
 A pointer is useless if you can't do anything with the memory, so that is where dereferencing comes in. You can do that by putting an ampersand `&` before the pointer.
