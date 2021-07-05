@@ -4,15 +4,15 @@ Structures are custom user-defined types. A structure is a data structure (hence
 
 ### Declaring a Structure
 
-First you must write the structure keyword `structure` followed by the name of the structure and all the structures fields surrounded by braces `{}`, don't forget your trusty semicolon `;`.
+First you must write the struct keyword `struct` followed by the name of the structure and all the structures fields surrounded by braces `{}`, don't forget your trusty comma `,`.
 ```c
-structure Person
+struct Person
 {
-    char* Name;
-    int Age;
+    char* Name,
+    int Age,
 
-    int Coolness;
-};
+    Coolness,
+}
 ```
 
 ### Using Structures
