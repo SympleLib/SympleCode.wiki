@@ -11,7 +11,7 @@ For instance declaring a function that would print text to the console could be 
 void PrintText(char* text)
 {
     puts(text);
-};
+}
 ```
 
 ### Calling Functions
@@ -25,7 +25,7 @@ PrintText("Hello, world!");
 
 Function hints are hints to the compiler that a function exists; this is useful for when your using from a library, or another source file. For example, if you wanted to use the `PrintText` from earlier in another file, you would use a function hint:
 ```c
-hint PrintText(char* text);
+extern void PrintText(char* text);
 ```
 Then you are free to call the function, otherwise the compiler will give you an error.
 
