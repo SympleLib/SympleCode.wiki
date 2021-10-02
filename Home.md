@@ -2,9 +2,10 @@
 
 ### Example Code
 
-> ```cs
+> ```java
 > import Libc;
 >
-> int Main(char **args, int nArgs) =>
+> void run {
 >     puts("Hello, world!");
+> }
 > ```
