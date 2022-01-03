@@ -1,1 +1,0 @@
-Type Modifiers are used for telling whether a type is mutable or not. As of the moment, this feature has no effect because it raises many bugs. 
