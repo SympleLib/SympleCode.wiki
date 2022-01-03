@@ -1,11 +1,11 @@
-# Welcome to the Symple C wiki!
+# Welcome to the Symple Code wiki!
 
 ### Example Code
 
 > ```java
-> import Libc;
+> @naked decl void puts(char*);
 >
-> void run {
+> void run() {
 >     puts("Hello, world!");
 > }
 > ```
